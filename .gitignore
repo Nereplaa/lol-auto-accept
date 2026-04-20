@@ -1,0 +1,9 @@
+# Derleme çıktıları
+dist/
+build/
+*.spec
+*.exe
+*.zip
+__pycache__/
+*.pyc
+icon.ico
