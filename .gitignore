@@ -6,4 +6,14 @@ build/
 *.zip
 __pycache__/
 *.pyc
-icon.ico
+
+# Debug & log
+debug_log.txt
+
+# Otomatik oluşturulan dosyalar
+champion_cache.json
+champion_icons/
+config.json
+
+# Claude geliştirme dosyaları
+CLAUDE.md

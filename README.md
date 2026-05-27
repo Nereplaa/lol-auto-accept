@@ -1,22 +1,62 @@
-LoL Auto-Accept - Otomatik Maç Kabul Edici
-==========================================
+# LoL Auto-Accept
 
-Bu uygulama, League of Legends maç bekleme ekranında çıkan "Kabul Et"
-penceresini otomatik olarak kabul eder.
+League of Legends için otomatik maç kabul, ban ve pick aracı.
 
-KULLANIM:
-1. LoL_AutoAccept.exe dosyasını çalıştırın.
-2. "Başlat" butonuna tıklayın.
-3. League of Legends istemcisini açın, uygulama otomatik bağlanır.
-4. Maç bulununca belirlediğiniz gecikme süresi kadar bekleyip kabul eder.
+---
 
-ÖZELLİKLER:
-- Gecikmeli kabul (0-10 saniye ayarlanabilir)
-- Sesli bildirim
-- Kabul edilen maç sayacı
-- Her zaman üstte seçeneği
+## Özellikler
 
-UYARI:
+- **Otomatik Maç Kabul** — Maç bulununca ayarlanan gecikme süresi kadar bekleyip kabul eder
+- **Otomatik Ban** — Şampiyon seç ekranında öncelik listenizdeki şampiyonu otomatik banlar
+- **Otomatik Pick** — Şampiyon seç ekranında öncelik listenizdeki şampiyonu otomatik seçer
+- **Şampiyon Öncelik Listesi** — Pick ve ban için ayrı öncelik sırası, ikonlu görünüm
+- **Gecikme Ayarı** — 0-10 saniye arası ayarlanabilir kabul gecikmesi
+- **Sesli Bildirim** — Maç bulununca ses uyarısı
+- **Kabul Sayacı** — Kabul edilen maç sayısını gösterir
+- **Her Zaman Üstte** — Pencereyi diğer pencerelerin üzerinde tutar
+
+---
+
+## Kurulum
+
+### Python ile Çalıştırma
+
+**Gereksinimler:** Python 3.10+
+
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+### Hazır .exe (Önerilen)
+
+[Releases](../../releases) sayfasından en son sürümü indirin ve `LoL_AutoAccept.exe` dosyasını çalıştırın.
+
+---
+
+## Kullanım
+
+1. Uygulamayı çalıştırın
+2. **Şampiyon Seçimi** sekmesinden pick ve ban öncelik listelerinizi oluşturun
+3. **Başlat** butonuna tıklayın
+4. League of Legends istemcisini açın — uygulama otomatik bağlanır
+
+---
+
+## Gereksinimler (Python)
+
+```
+requests
+websockets
+psutil
+urllib3
+Pillow
+```
+
+---
+
+## Uyarı
+
 Bu uygulama resmi olmayan LCU (League Client Update) API'sini kullanır.
 Riot Games'in üçüncü taraf yazılım politikasına aykırı olabilir.
 Kullanım sorumluluğu tamamen kullanıcıya aittir.
