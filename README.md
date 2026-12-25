@@ -60,3 +60,11 @@ Pillow
 Bu uygulama resmi olmayan LCU (League Client Update) API'sini kullanır.
 Riot Games'in üçüncü taraf yazılım politikasına aykırı olabilir.
 Kullanım sorumluluğu tamamen kullanıcıya aittir.
+
+## Lisans ve Atıf
+
+Copyright (c) 2026 Alperen Yağmur. **Tüm hakları saklıdır.**
+
+Bu proje açık kaynak değildir. Yazılı izin olmadan kullanılamaz, kopyalanamaz, değiştirilemez, dağıtılamaz veya ticari amaçla kullanılamaz. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+
+İzin için [GitHub üzerinden](https://github.com/Nereplaa) iletişime geçin. Atıf: Alperen Yağmur, *lol-auto-accept*, https://github.com/Nereplaa/lol-auto-accept
